@@ -1,0 +1,9 @@
+AUREON Academy - arquivo recuperado
+
+Conteudo:
+- public/index.html: prototipo HTML recuperado da biblioteca.
+
+IMPORTANTE:
+Este arquivo e um prototipo front-end. A tela de acesso e demonstrativa e nao oferece autenticacao segura em servidor. Os dados ficam no navegador e nao possuem armazenamento central persistente. Nao utilize dados pessoais reais nem considere este pacote uma versao Enterprise pronta para producao.
+
+Para publicar somente a demonstracao estatica, envie o conteudo da pasta public para um servico de hospedagem estatica. Isso nao ativa backend, banco de dados ou login seguro.
